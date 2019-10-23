@@ -14,15 +14,15 @@ Você pode acessar a plataforma clicando aqui: [https://acg-front.herokuapp.com/
 
 ### Secretaria
 *  Usuário:
-*    secretaria
+   * secretaria
 *  Senha:
-*    1542
+   * 1542
 
 ### Colegiado
- Usuário:
-   colegiado
- Senha:
-   1542
+*  Usuário:
+   * colegiado
+*  Senha:
+   * 1542
 
 # Passo 2 - Efetuar login
   * Entre no sistema [https://acg-front.herokuapp.com/](https://acg-front.herokuapp.com/)
