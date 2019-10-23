@@ -1,3 +1,6 @@
+* [Quem Somos](https://github.com/jviriato/acg-front/wiki) 
+* [Plano de Testes](https://github.com/jviriato/acg-front/wiki/Plano-de-Teste)
+
 ## Quem somos
 
 Visamos facilitar a esteira burocrática do envio de ACGs -Atividades Complementares à Graduação- nas universidades federais, através de um sistema simples, prático e rápido!
