@@ -1,5 +1,5 @@
 * [Quem Somos](https://github.com/jviriato/acg-front/wiki) 
-* [Plano de Testes](https://github.com/jviriato/acg-front/wiki/Plano-de-Teste)
+* [Plano de Testes](https://github.com/jviriato/acg-front/wiki/Plano-de-Testes)
 
 Você pode acessar a plataforma clicando aqui: [https://acg-front.herokuapp.com/](https://acg-front.herokuapp.com/)
 
