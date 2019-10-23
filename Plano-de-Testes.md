@@ -12,11 +12,15 @@ Você pode acessar a plataforma clicando aqui: [https://acg-front.herokuapp.com/
 *  Senha:
     * qualquer
 
+***
+
 ### Secretaria
 *  Usuário:
    * secretaria
 *  Senha:
    * 1542
+
+***
 
 ### Colegiado
 *  Usuário:
