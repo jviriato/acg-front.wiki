@@ -1,5 +1,5 @@
 * [Quem Somos](https://github.com/jviriato/acg-front/wiki) 
-* [Plano de Testes](https://github.com/jviriato/acg-front/wiki/Plano-de-Teste)
+* [Plano de Testes](https://github.com/jviriato/acg-front/wiki/Plano-de-Testes)
 
 ## Quem somos
 
