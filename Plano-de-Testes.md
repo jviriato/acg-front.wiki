@@ -7,16 +7,16 @@ Você pode acessar a plataforma clicando aqui: [https://acg-front.herokuapp.com/
 # Passo 1 - Escolher o usuário
 
 ### Aluno
- Usuário:
-   qualquer
- Senha:
-   qualquer
+*  Usuário:
+*    qualquer
+*  Senha:
+*    qualquer
 
 ### Secretaria
- Usuário:
-   secretaria
- Senha:
-   1542
+*  Usuário:
+*    secretaria
+*  Senha:
+*    1542
 
 ### Colegiado
  Usuário:
