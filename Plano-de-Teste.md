@@ -25,6 +25,9 @@ Você pode acessar a plataforma clicando aqui: [https://acg-front.herokuapp.com/
   * Entre no sistema [https://acg-front.herokuapp.com/](https://acg-front.herokuapp.com/)
   * Efetue login com o usuário selecionado
   * Vá para o caminho conforme o usuário.
+     * [Aluno](https://github.com/jviriato/acg-front/wiki/Plano-de-Teste#caminho-aluno)
+     * [Secretaria](https://github.com/jviriato/acg-front/wiki/Plano-de-Teste#caminho-secretaria)
+     * [Colegiado](https://github.com/jviriato/acg-front/wiki/Plano-de-Teste#caminho-colegiado)
 
 
 ***
