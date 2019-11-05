@@ -8,9 +8,9 @@ Você pode acessar a plataforma clicando aqui: [https://acg-front.herokuapp.com/
 
 ### Aluno
 *  Usuário:
-    * qualquer
+    * aluno
 *  Senha:
-    * qualquer
+    * 1542
 
 ***
 
